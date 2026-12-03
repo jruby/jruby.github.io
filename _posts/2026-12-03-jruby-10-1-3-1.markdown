@@ -1,0 +1,28 @@
+---
+layout: post
+title: JRuby 10.1.3.1 Released
+---
+
+The JRuby community is pleased to announce the release of JRuby 10.1.3.1.
+
+* Homepage: [https://www.jruby.org/](https://www.jruby.org/)
+* Download: [https://www.jruby.org/download](https://www.jruby.org/download)
+
+JRuby 10.1.x targets Ruby 4.0 compatibility.
+
+Thank you to our contributors this release, you help keep JRuby moving forward!
+
+Notable Changes
+---------------
+
+### Security
+
+* This security release fixes a medium to high-severity issue affecting prior JRuby versions
+    * Users should upgrade promptly.
+    * Technical details will be shared on December 8, 2026 at 18:00UTC.
+
+### 1 Issues and PRs resolved for 10.1.3.1
+
+- #10204 [Update jcodings to 1.0.67 and joni to 2.2.12][#10204]
+
+[#10204]:https://github.com/jruby/jruby/pull/10204
