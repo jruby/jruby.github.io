@@ -23,6 +23,6 @@ Notable Changes
 
 ### 1 Issues and PRs resolved for 9.4.16.1
 
-- #10203 [Update jcodings to 1.0.67 and joni to 2.2.5][#10203]
+- #10203 [Update jcodings to 1.0.67 and joni to 2.2.12][#10203]
 
 [#10203]:https://github.com/jruby/jruby/pull/10203
